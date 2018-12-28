@@ -1,4 +1,5 @@
-# [vscode-go](https://github.com/Microsoft/vscode-go)
+# Language Client
+## [vscode-go](https://github.com/Microsoft/vscode-go)
 
 ```json
 {
@@ -17,11 +18,11 @@
 }
 ```
 
-# [coc.nvim](https://github.com/neoclide/coc.nvim)
+## [coc.nvim](https://github.com/neoclide/coc.nvim)
 
 Please reference [Language server](https://github.com/neoclide/coc.nvim/wiki/Language-servers#go)
 
-# [LanguageClient-neovim](https://github.com/autozimu/LanguageClient-neovim)
+## [LanguageClient-neovim](https://github.com/autozimu/LanguageClient-neovim)
 
 ```vim
 let g:LanguageClient_rootMarkers = {
