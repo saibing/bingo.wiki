@@ -1,5 +1,7 @@
 # Contents
 
+## [Supported Features](https://github.com/saibing/bingo/wiki/Supported-Features)
+
 ## [Install](https://github.com/saibing/bingo/wiki/Install)
 
 ## [Configuration](https://github.com/saibing/bingo/wiki/Configuration)
