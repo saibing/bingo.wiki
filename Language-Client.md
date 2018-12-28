@@ -19,7 +19,7 @@
 
 # [coc.nvim](https://github.com/neoclide/coc.nvim)
 
-[Language server](https://github.com/neoclide/coc.nvim/wiki/Language-servers#go)
+Please reference [Language server](https://github.com/neoclide/coc.nvim/wiki/Language-servers#go)
 
 # [LanguageClient-neovim](https://github.com/autozimu/LanguageClient-neovim)
 
