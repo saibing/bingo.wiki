@@ -1,0 +1,15 @@
+# Content
+
+## Differences between go-langserver, bingo, golsp
+
+- [go-langserver](https://github.com/sourcegraph/go-langserver)
+
+> go-langserver is designed for online code reading such as github.com.
+
+- [bingo](https://github.com/saibing/bingo)
+
+> bingo is designed for offline editors such as vscode, vim, it focuses on code editing.
+
+- [golsp](https://github.com/golang/tools/blob/master/cmd/golsp/main.go)
+
+> golsp is an official language server,  and it is currently in early development.
