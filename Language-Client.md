@@ -30,7 +30,7 @@ let g:LanguageClient_rootMarkers = {
         \ }
 
 let g:LanguageClient_serverCommands = {
-    \ 'go': ['bingo', '--mode', 'stdio', '--format-style', 'goimports'],
+    \ 'go': ['bingo', '--format-style', 'goimports'],
     \ }
 
 ```
