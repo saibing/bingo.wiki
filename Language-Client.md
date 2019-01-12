@@ -9,7 +9,7 @@
         "go-langserver": "bingo"
     },
 
-    "go.languageServerFlags": ["--pprof", ":6060"],
+    "go.languageServerFlags": ["--format-style", "goimports"],
 
     "go.languageServerExperimentalFeatures": {
         "format": true,
@@ -30,7 +30,7 @@ let g:LanguageClient_rootMarkers = {
         \ }
 
 let g:LanguageClient_serverCommands = {
-    \ 'go': ['bingo', '--mode', 'stdio', '--logfile', '/tmp/lspserver.log','--trace', '--pprof', ':6060'],
+    \ 'go': ['bingo', '--mode', 'stdio', '--format-style', 'goimports'],
     \ }
 
 ```
