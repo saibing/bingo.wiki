@@ -10,6 +10,6 @@
 
 > bingo is designed for offline editors such as vscode, vim, it focuses on code editing.
 
-- [golsp](https://github.com/golang/tools/blob/master/cmd/golsp/main.go)
+- [gopls](https://github.com/golang/tools/blob/master/cmd/gopls/main.go)
 
-> golsp is an official language server,  and it is currently in early development.
+> gopls is an official language server,  and it is currently in early development.
