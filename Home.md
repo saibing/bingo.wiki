@@ -13,4 +13,4 @@
 ## Similar projects
 
 * [go-langserver](https://github.com/sourcegraph/go-langserver)
-* [golsp](https://github.com/golang/tools/blob/master/cmd/golsp/main.go)
+* [gopls](https://github.com/golang/tools/blob/master/cmd/golsp/main.go)
