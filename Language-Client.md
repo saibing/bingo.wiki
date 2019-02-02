@@ -9,7 +9,7 @@
         "go-langserver": "bingo"
     },
 
-    "go.languageServerFlags": ["--format-style", "goimports"],
+    "go.languageServerFlags": [],
 
     "go.languageServerExperimentalFeatures": {
         "format": true,
